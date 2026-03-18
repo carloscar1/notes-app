@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #efece0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.app {
+    width: 100%;
+    max-width: 900px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 5rem;
+    margin-bottom: 10px;
+    color: #373904;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #4a3e0b;
+    font-size: 1rem;
+}
+
+.note-input-section {
+    background-color: #fff59d;
+    padding: 25px;
+    border: 1px solid #e0c85c;
+    box-shadow: 6px 6px 0 #d4b93d;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+#note-input {
+    width: 100%;
+    min-height: 140px;
+    resize: vertical;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 1rem;
+    color: #4a3b00;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+#note-input::placeholder {
+    color: #8c7a2b;
+}
+
+#add-note-btn {
+    background-color: #fdd835;
+    color: #4a3b00;
+    border: 1px solid #c6a700;
+    padding: 12px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s ease;
+}
+
+#add-note-btn:hover {
+    background-color: #fbc02d;
+    transform: translateY(-2px);
+}
+
+.notes-section h2 {
+    margin-bottom: 20px;
+    color: #3d3101;
+}
+
+#notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.note-card {
+    background-color: #fff59d;
+    padding: 20px;
+    min-height: 180px;
+    border: 1px solid #e0c85c;
+    box-shadow: 6px 6px 0 #d4b93d;
+    border-radius: 6px;
+    position: relative;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    color: #4a3b00;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.delete-btn {
+    margin-top: 15px;
+    background-color: #ef5350;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
